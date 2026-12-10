@@ -1,4 +1,3 @@
-
 # AstraGuard AI
 ### Autonomous AI Cyber Threat Intelligence & Adversarial Attack Simulation Platform
 
@@ -44,69 +43,79 @@ AstraGuard-AI/
 ├── data/
 ├── tests/
 ├── requirements.txt
-├── .env
+├── .gitignore
 └── README.md
 ```
 
 ## Installation
 
-1. Clone the repository.
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/janczzjancy-maker/AstraGuard-AI.git
 ```
 
-2. Open the project folder.
+### 2. Open the Project Folder
 
 ```bash
 cd AstraGuard-AI
 ```
 
-3. Create and activate the environment.
+### 3. Create and Activate the Environment
 
 ```bash
 conda create -n astraguard python=3.11
 conda activate astraguard
 ```
 
-4. Install dependencies.
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-5. Configure your Gemini API key in the root `.env` file.
+### 5. Configure Environment Variables
+
+Create a `.env` file in the project root directory.
+
+Add your Gemini API key:
 
 ```env
 GEMINI_API_KEY=your_api_key
-GEMINI_MODEL=gemini-3.5-flash-lite
+GEMINI_MODEL=your_configured_model
 ```
 
-6. Start the backend.
+Replace the placeholder with your actual API key and configured model. Never upload your API key to GitHub.
+
+### 6. Start the Backend
 
 ```bash
 uvicorn backend.main:app --reload
 ```
 
-7. Open API documentation.
+### 7. Open API Documentation
+
+Visit:
 
 http://127.0.0.1:8000/docs
 
-8. Open `frontend/index.html` using VS Code Live Server.
+### 8. Run the Frontend
+
+Open `frontend/index.html` using VS Code Live Server.
 
 ## API Endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
-| POST | /api/threat/analyze | Analyze threats |
-| GET | /api/analytics/summary | Analytics summary |
-| GET | /api/analytics/history | Threat history |
-| GET | /api/reports/latest | Download PDF report |
+| POST | `/api/threat/analyze` | Analyze security threats |
+| GET | `/api/analytics/summary` | Get analytics summary |
+| GET | `/api/analytics/history` | View threat history |
+| GET | `/api/reports/latest` | Download latest PDF report |
 
 ## Project Goal
 
-To support cybersecurity analysis through AI-assisted threat assessment, threat intelligence, and incident response recommendations.
+To support cybersecurity analysis through AI-assisted threat assessment, threat intelligence, risk classification, and incident response recommendations.
 
 ## Author
 
-jancy
+Jancy
